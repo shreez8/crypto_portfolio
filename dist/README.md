@@ -68,15 +68,4 @@ This is a standalone application built with:
 - PySide6 for the GUI
 - PyInstaller for packaging
 
-**Version:** 2.0 (with auto-installer)  
-**Built:** October 18, 2025
 
----
-
-## 🔄 What's New in v2.0
-
-- ✅ **Auto-installer**: No more manual browser setup!
-- ✅ **Persistent installation**: Browsers stay installed between runs
-- ✅ **Better error handling**: Clearer messages and recovery
-- ✅ **Improved packaging**: All Playwright data included
-- ✅ **User-friendly setup**: Works out of the box

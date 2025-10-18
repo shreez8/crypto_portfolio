@@ -52,13 +52,9 @@ The app generates a CSV file with:
 3. Try with fewer wallets first
 4. If behind a corporate firewall, contact your IT administrator
 
-### If export fails:
-1. Make sure you have write permissions to the selected folder
-2. Close any Excel files that might be using the CSV
 
-## 🌐 Corporate/Proxy Networks
 
-If you're behind a corporate proxy, the browser installation might fail. Contact your IT administrator or try running from a network with direct internet access.
+
 
 ## 📞 Support
 
